@@ -31,16 +31,16 @@ J2
 
 J3
 
-- [ ] Livrable : Architecture back-end initialisée + connexion BDD opérationnelle 
+- [x] Livrable : Architecture back-end initialisée + connexion BDD opérationnelle 
 > Création classes PHP, connexion BDD avec PDO, implémentation pattern MVC basique.
 
-- [ ] Livrable : CRUD principal fonctionnel avec tests 
+- [x] Livrable : CRUD principal fonctionnel avec tests 
 > Implémentation opérations de base : Create, Read, Update, Delete pour l'entité principale du projet.
 
-- [ ] Livrable : Application sécurisée selon standards web 
+- [x] Livrable : Application sécurisée selon standards web 
 > Protection contre injection SQL (requêtes préparées), XSS (validation/échappement), CSRF. Gestion sessions sécurisée.
-> 
-- [ ] Livrable : Fonctionnalités spécialisées opérationnelles 
+
+- [x] Livrable : Fonctionnalités spécialisées opérationnelles 
 > Développement fonctionnalités avancées selon projet : emails, géolocalisation, PDF, calculs complexes.
 
 ------
