@@ -15,16 +15,16 @@ J1
 
 J2
 
-- [ ] Livrable : Pages HTML complètes avec CSS responsive fonctionnel 
+- [x] Livrable : Pages HTML complètes avec CSS responsive fonctionnel 
 > Création structure HTML sémantique, intégration CSS responsive avec Bootstrap. Mise en place navigation et layout général.
 
 - [x] Livrable : Environnement dev opérationnel + premier commit Git 
 > Configuration Laragon, création base de données, initialisation Git, structure dossiers projet.
 
-- [ ] Livrable : Interface utilisateur complètement interactive 
+- [x] Livrable : Interface utilisateur complètement interactive 
 > Implémentation JavaScript pour formulaires, validation côté client, interactions utilisateur (modals, onglets, calendrier).
 
-- [ ] Livrable : Front-end 100% fonctionnel validé par formateur
+- [x] Livrable : Front-end 100% fonctionnel validé par formateur
 > Démonstration interface complète au formateur. Validation ergonomie, responsive, interactions.
 
 ------
